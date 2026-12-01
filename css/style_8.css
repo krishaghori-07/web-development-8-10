@@ -296,6 +296,71 @@ footer a{
     color: #c4b5fd;
     text-decoration: none;
 }
+/*tablet */
+@media(max-width:900px)
+{
+    header{
+        flex-direction: column;
+        gap: 15px;
+    }
+    .hero{
+        flex-direction: column-reverse;
+        text-align: center;
+    }
+    .hero-image{
+        width: 300px;
+    }
+    .hero-buttons{
+        justify-content: center;
+    }
+    .skill-grid{
+        grid-template-columns: repeat(2,1fr);
+    }
+    .project-grid{
+        grid-template-columns: repeat(2,1fr);
+    }
+}
+/*mobile*/
+@media(max-width:600px)
+{
+    nav{
+        justify-content: center;
+        gap: 12px 18px;
+    }
+    .hero{
+        padding:55px 6%;
+    }
+    .hero h1{
+        font-size:32px;
+    }
+    .hero h2{
+        font-size: 21px;
+    }
+    .hero-image{
+        width: 250px;
+    }
+    .image-circle img{
+        height: 240px;
+    }
+    .floating-tag{
+        left: -10px;
+    }
+    .section{
+        padding:60px 6%;
+    }
+    section>h2{
+        font-size:28px;
+    }
+    .skill-grid,
+    .project-grid
+    {
+        grid-template-columns: 1fr;
+    }
+    footer{
+        flex-direction:column;
+        text-align: center;
+    }
+}
 
 
 
