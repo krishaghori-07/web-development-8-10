@@ -1,0 +1,40 @@
+---------------------------------------------------------------------------------------------
+html
+---------------------------------------------------------------------------------------------
+1.create a personal profile page suign heading,paragraphs and images.
+2.create a webpage about your favourite city using headings and pargarphs.
+3.create a student registration form using text ,email ,password,rdaio button and checkboxes.
+4.create a table showing student names,rollno,subjects and marks.
+5.create a webpage witha ordered list and unordered list of your favourite foods.
+6.create a navigation menu using anchor tags.(Home,About,
+Services,Contact)
+7.create a simple online shopping webpage displaying 5 products with images,names and prices.
+8.create college admission form with personal details and educational information.
+9.create a webpage containing links to 5 different websites that open in new tabs.
+10.create a retaurant menu webpage using headings,images,lists,tables,nd links.
+11.make one vertical contact us web page.
+12.make one horizontal forgot password page.
+13.make single page website of restaurant menu.
+14.make one vertical forgot password page.
+15.make one web page of change password.
+16.modify the 23_student_info.html.
+17.create your resume using all output related html tags.
+18.create one registration page like shadi.com.
+19.create a web page that will display 5 countries detail.display name,capital,presidant,population,gdp,per person income and placed to visit.
+20.create a table that will display country name,area,currency,president, name in table formate of 10 asian countries.
+---------------------------------------------------------------------------
+css
+---------------------------------------------------------------------------
+1.create a web page with heading,paragraph and button
+-change text colors and background colors.
+-use different fonts and font-sizes.
+-add padding and margins
+2.create three boxes containing a title,images and description
+-add borders and round corners.
+-apply shadow.
+-align the cards in one row.
+3.create four different buttons using css
+-hover effects
+-border-radius.
+-gradient backgrounds.
+-smooth-transitions.
