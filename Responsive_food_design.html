@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Foodie resturant</title>
+    <style>
+        body{
+            margin:0;
+            font-family: Arial, Helvetica, sans-serif;
+            background-color: #fff8f0;
+        }
+        header{
+            background-color: #e63946;
+            color:white;
+            padding:25px;
+            text-align: center;
+        }
+        nav{
+            background-color: #333;
+            padding:15px;
+            text-align: center;
+        }
+        nav a{
+            color:white;
+            text-decoration: none;
+            margin:20px;
+        }
+        .container{
+            display: flex;
+            justify-content: center;
+            gap:25px;
+            padding:30px;
+        }
+        .food{
+            background-color: white;
+            width:250px;
+            padding: 20px;
+            text-align: center;
+            border-radius: 15px;
+            box-shadow: 0 4px 10px #ccc;
+        }
+        .food img{
+            width: 100%;
+            height: 150px;
+            object-fit: cover;
+            border-radius:10px;
+        }
+        button{
+            background-color: black;
+            color: white;
+            padding: 10px 20px;
+            border: none;
+            border-radius: 5px;
+            cursor: pointer;
+            transition: 0.3s;
+        }
+        button:hover{
+            /* transform:translateY(-5px); */
+            transform: scale(1.2);
+            background-color: green;
+            box-shadow: 0 5px 10px gray;
+        }
+    </style>
+</head>
+<body>
+    <header>
+        <h1>Foodie restaurant</h1>
+        <p>Delicius food,happy life!</p>
+    </header>
+    <nav>
+        <a href="#">Home</a> 
+        <a href="#">Menu</a> 
+        <a href="#">About</a> 
+        <a href="#">Contact</a> 
+    </nav>
+    <div class="container">
+        <div class="food">
+            <img src="https://www.shutterstock.com/image-photo/veg-extravaganza-loaded-flavorful-pizza-600w-2700208497.jpg" alt="No image">
+            <h2>Pizza</h2>
+            <p>New style testy pizza</p>
+            <button>Order now</button>
+
+
+            <div class="food">
+            <img src="https://t3.ftcdn.net/jpg/00/94/92/10/360_F_94921053_Lc06uabhNtMNSKq6H5gBhZVDoI6nKjXW.jpg" alt="No image">
+            <h2>Burger</h2>
+            <p>Fresh and testy burger</p> 
+            <button>Order now</button>
+            
+            
+            <div class="food">
+            <img src="data:image/jpeg;base64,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"alt="No image">
+            <h2>French fries</h2>
+            <p>Hot and testy French fries</p>
+            <button>Order now</button>
+ 
+        </div>
+    </div>
+</body>
+</html>
