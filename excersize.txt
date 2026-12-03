@@ -38,3 +38,13 @@ css
 -border-radius.
 -gradient backgrounds.
 -smooth-transitions.
+4.stylish typography design
+-use different font-families.
+-apply text-shadow.
+-use letter-spacing and line height.
+-create colorful headings.
+5.modern login form.
+-use gradient background.
+-add border-radius.
+-apply box shadow.
+-use :focus on input fields.
