@@ -22,6 +22,16 @@ Services,Contact)
 18.create one registration page like shadi.com.
 19.create a web page that will display 5 countries detail.display name,capital,presidant,population,gdp,per person income and placed to visit.
 20.create a table that will display country name,area,currency,president, name in table formate of 10 asian countries.
+--------------------------------------------------------------------------------------------------------
+html5
+--------------------------------------------------------------------------------------------------------
+1.personal digital id card.
+    -create a digital identity card.
+    -include name,photo,date of birth,email and phone number.
+    -use <figure>,<figcaption> and <address>
+2.restaurant food menu
+    -create a retaurant menu with breakfast,lunch and dinner.
+    -use <section>,<article> and <details>
 ---------------------------------------------------------------------------
 css
 ---------------------------------------------------------------------------
@@ -38,13 +48,3 @@ css
 -border-radius.
 -gradient backgrounds.
 -smooth-transitions.
-4.stylish typography design
--use different font-families.
--apply text-shadow.
--use letter-spacing and line height.
--create colorful headings.
-5.modern login form.
--use gradient background.
--add border-radius.
--apply box shadow.
--use :focus on input fields.
