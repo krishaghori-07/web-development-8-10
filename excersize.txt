@@ -54,3 +54,13 @@ css
 -create a pink/purple theme,services section,,gallery and appointemtn layout.
 6.car show-room websites
 -create a brown/gray theme,services section,gallery,customer reviews section,online booking,select card modeals by the images and prebooking section.
+7.navigatin-bar
+-create horizontal navbar
+-use:hover
+-add transition effects
+-make it responsive.
+8.creative button collection
+-create 5 different buttons
+-use gradients
+-add transform effects
+-create hover animations.
