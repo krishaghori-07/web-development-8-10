@@ -64,3 +64,5 @@ css
 -use gradients
 -add transform effects
 -create hover animations.
+9.e-commerce product cards
+-create 6 product cards with images,prices,disocunt labels and hover zoom effect.
