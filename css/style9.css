@@ -334,3 +334,131 @@ offer banner
     background:#25204a;
     color: white;
 }
+/*=========================
+about section
+===========================*/
+.about{
+    display: flex;
+    align-items: center;
+    gap: 60px;
+    padding: 70px 8%;
+}
+.about-image{
+    width: 50%;
+}
+.about-image img{
+    width: 100%;
+    height: 350px;
+    object-fit: cover;
+    border-radius: 15px;
+}
+.about-content>p:first-child{
+    color: #e83e8c;
+    letter-spacing: 3px;
+    font-weight: 600;
+    font-size: 13px;
+}
+.about-content h2{
+    color: #25204a;
+    font-size: 34px;
+    margin: 15px 0;
+}
+.about-content>p:not(:first-child){
+    color: #777;
+    line-height: 1.9;
+    margin-bottom: 25px;
+}
+/*========================
+newsletter
+==========================*/
+.newsletter{
+    background: #fff0f6;
+    text-align:center;
+    padding: 65px 20px;
+
+}
+.newsletter h2{
+    font-size: 30px;
+    color: #25204a;
+    margin-bottom: 12px;
+}
+.newsletter p{
+    color: #777;
+    margin-bottom: 25px;
+}
+.newsletter-form{
+    display: flex;
+    justify-content: center;
+    max-width: 500px;
+    margin: auto;
+}
+.newsletter-form input{
+    flex: 1;
+    padding: 15px;
+    border: 1px solid #ddd;
+    outline: none;
+    min-width: 0;
+}
+.newsletter-form input:focus{
+    border-color:#e83e8c;
+}
+.newsletter-form button{
+    padding: 15px 25px;
+    border: none;
+    background: #e83e8c;
+    color: white;
+    border-radius: 0 6px 6px 0;
+    cursor: pointer;
+}
+/*============================
+footer
+==============================*/
+footer{
+    background:#25204a;
+    color: white;
+    padding: 60px 8% 20px;
+}
+.footer-container{
+    display: grid;
+    grid-template-columns: repeat(4,1fr);
+    gap: 35px;
+}
+.footer-box h2{
+    font-size: 12px;
+    margin-bottom: 15px;
+}
+.footer-box h3{
+    margin-bottom: 20px;
+    font-size: 18px;
+}
+.footer-box p{
+    color: #c4c0d8;
+    font-size: 13px;
+    line-height: 1.9;
+    margin-bottom:10px;
+}
+.footer-box a{
+    display: block;
+    color: #c4c0d8;
+    margin-bottom: 12px;
+    font-size: 13px;
+    transition: 0.3s;
+}
+.footer-box a:hover{
+    color: #e83e8c;
+    padding-left: 5px;
+}
+.copyright{
+    text-align: center;
+    border-top:1px solid #514b70;
+    padding-top: 20px;
+    margin-top: 45px; 
+}
+.copyright p{
+    color: #c4c0d8;
+    font-size: 13px;
+}
+
+
+
+
