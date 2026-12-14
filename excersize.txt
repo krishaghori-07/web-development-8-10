@@ -70,6 +70,15 @@ css
 -design navbar,hero section,menu cards and footer.
 11.neon text animations
 -use @keyframes,text-shadow and infinite animation.
+12.Anmated button
+-create a button with a gradient.
+-add hover animation.
+-use backdrop-filter:blur().
+---------------------------------------------------------------------------------
+Bootstrap
+---------------------------------------------------------------------------------
+1.create 3 pargraphs 
+-use bootstrap colors like text-primary,text-success and text-danger.
 
 
 
