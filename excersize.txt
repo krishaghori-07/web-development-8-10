@@ -79,6 +79,18 @@ Bootstrap
 ---------------------------------------------------------------------------------
 1.create 3 pargraphs 
 -use bootstrap colors like text-primary,text-success and text-danger.
+2.paragraph styling
+-create 3 pragraphs.
+-Apply text-center,text-startand text-end.
+-change paragraph colors.
+3.bootstrap buttons
+-create 6 buttons:
+1.primary
+2.success
+3.danger
+4.warning
+5.info
+6.dark
 
 
 
