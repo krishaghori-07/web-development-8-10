@@ -87,10 +87,14 @@ Bootstrap
 -create 6 buttons:
 1.primary
 2.success
-3.danger
+3.danger.
 4.warning
 5.info
 6.dark
+4.create a webpage using the container and container-fluid.
+5.create 3 columns using col-md-4.
+6.create one ordered list which has the 15 students data.
+7.create one unordered list which displays the data horizontally.
 
 
 
