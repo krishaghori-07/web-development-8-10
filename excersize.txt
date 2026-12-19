@@ -95,6 +95,10 @@ Bootstrap
 5.create 3 columns using col-md-4.
 6.create one ordered list which has the 15 students data.
 7.create one unordered list which displays the data horizontally.
+8.create a footer with 3 columns.
+-add about us,quick links and contact infromation.
+9.create a crad wit header,body and footer.
+-add title and caption
 
 
 
