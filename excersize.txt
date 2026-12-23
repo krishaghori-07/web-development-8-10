@@ -102,7 +102,7 @@ Bootstrap
 10.create three cards in a row.
 11.create a card group that containing four cards.
 12.create a card group with 2 rows and 4 columns which include the image and thier description.
-
+13.create a image slider which contain the 5 images and keep them in autoslides.(don't give them buttons)
 
 
 
