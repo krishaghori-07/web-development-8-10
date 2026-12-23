@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>
+        Radio button
+    </title>
+     <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.0.2/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-EVSTQN3/azprG1Anm3QDgpJLIm9Nao0Yz1ztcQTwFspd3yD65VohhpuuCOmLASjC" crossorigin="anonymous">
+</head>
+<body>
+    <div class="container mt-5">
+        <h3>student registration form</h3>
+        <form>
+            <label class="form-label">Select gender:</label>
+            <div class="form-check form-check-inline">
+                <input type="radio" name="gender" id="male" value="male" class="form-check-input">
+                <label class="form-check-label" for="male">Male</label>
+            </div>
+            <div class="form-check form-check-inline">
+                <input type="radio" name="gender" id="female" value="female" class="form-check-input">
+                <label class="form-check-label" for="female">Female</label>
+            </div>
+            <div class="form-check form-check-inline">
+                <input type="radio" name="gender" id="other" value="other" class="form-check-input">
+                <label class="form-check-label" for="other">other</label>
+            </div>
+            <br><br>
+            <button type="submit" class="btn btn-primary">
+                submit
+            </button>
+        </form>
+    </div>
+</body>
+</html>
