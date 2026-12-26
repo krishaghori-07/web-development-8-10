@@ -103,8 +103,11 @@ Bootstrap
 11.create a card group that containing four cards.
 12.create a card group with 2 rows and 4 columns which include the image and thier description.
 13.create a image slider which contain the 5 images and keep them in autoslides.(don't give them buttons)
-
-
+14.make one vertical form for user registration.
+15.take 4 images in container and apply the image-fluid to 2 images and apply image-thumbnail to 2 images.
+16.alert messages.
+-create 6 different alert messages .
+-display success,error,warning and information messages.
 
 
 
